@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.7.0
+
+### Features
+
+- `GetDocumentEdocAsync` returns a document's electronic document as the response body in a single request, with no export task and no download link. `GetDocumentEdocParameters.Range` takes a single byte range (`bytes=a-b`, `bytes=a-` or `bytes=-n`) and returns `206` with exactly those bytes; a range that starts at or after the end of the document throws `ApiException` with status `416`, and multiple ranges are not supported. One request returns at most 128 MiB, so download a larger electronic document in ranges of at most that size. When the repository requires an export audit reason, every request, including each range request, must carry `AuditReasonId`. An entry that is not a document, or a document without an electronic document, returns `404`.
+- `ExportEntryRequestImageOptions.Encoding` sets the compression of the pages in a TIFF image export (`MultiPageTIFF` or `SinglePageTIFF` only; another format with an encoding returns `400`). `ExportEntryRequestImageEncoding` values: `AsStored` copies the stored pages without decoding them, so the export is about the size of the stored document; `Lossless` writes CCITT G4 or LZW only, with the same pixels as `Uncompressed`; `Uncompressed`, `G4`, `LZW` and `JPEG` force that compression.
+
+### Behavior changes
+
+These are server changes. They apply to every client version; this release documents them.
+
+- **A TIFF image export without `Encoding` is now exported `AsStored` instead of uncompressed.** Pages keep the compression they are stored in: most often CCITT G4, LZW or JPEG inside the TIFF (compression 7), sometimes CCITT G3, Deflate or PackBits. Some older TIFF readers cannot open JPEG or Deflate inside a TIFF; for those, set `Encoding` to `Lossless`. To keep the previous output, set `Encoding` to `Uncompressed`.
+- A `MultiPageTIFF` export that would be larger than 4 GB, the most a TIFF file can hold, used to complete with the pages past that point missing. It now fails with `400`.
+
 ## 2.6.0
 
 ### Features
