@@ -13,6 +13,7 @@ var class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client =
     [ "ExportEntryAsync", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client.html#a13dce1fef2eb65f94c86b53478b5f71a", null ],
     [ "GenerateTextAsync", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client.html#a1be926b6fe276e3614b6955c0cf14745", null ],
     [ "GetAlternateEdocInfoAsync", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client.html#ab4db95ad36a186d9297b3a6a4bd8494b", null ],
+    [ "GetDocumentEdocAsync", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client.html#a3bc137dd26d94eea9e978130f3fa75f6", null ],
     [ "GetDocumentLockInfoAsync", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client.html#a69eb07c734bb4c482023d5be72e4bf2d", null ],
     [ "GetEntryAsync", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client.html#a3bbdcfb469f0837006e7ef10fd42e564", null ],
     [ "GetEntryAsync", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_entries_client.html#ad0894b4fe48d0fb63a13f51738eb9063", null ],

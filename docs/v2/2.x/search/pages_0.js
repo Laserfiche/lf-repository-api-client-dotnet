@@ -1,6 +1,9 @@
 var searchData=
 [
-  ['ai_20assistant_20instructions_0',['AI assistant instructions',['../md__a_g_e_n_t_s.html',1,'']]],
-  ['api_20client_20net_1',['Laserfiche Repository API Client .NET',['../index.html',1,'']]],
-  ['assistant_20instructions_2',['AI assistant instructions',['../md__a_g_e_n_t_s.html',1,'']]]
+  ['0_0',['0',['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md38',1,'1.0.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md31',1,'2.0.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md19',1,'2.1.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md17',1,'2.2.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md15',1,'2.3.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md13',1,'2.4.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md9',1,'2.5.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md5',1,'2.6.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md2',1,'2.7.0']]],
+  ['0_200_1',['0 0',['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md38',1,'1.0.0'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md31',1,'2.0.0']]],
+  ['0_201_2',['0 1',['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md36',1,'1.0.1'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md28',1,'2.0.1']]],
+  ['0_202_3',['0 2',['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md34',1,'1.0.2'],['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md26',1,'2.0.2']]],
+  ['0_203_4',['2.0.3',['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md24',1,'']]],
+  ['0_204_5',['2.0.4',['../md__c_h_a_n_g_e_l_o_g.html#autotoc_md22',1,'']]]
 ];

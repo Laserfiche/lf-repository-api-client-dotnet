@@ -132,6 +132,7 @@ var hierarchy =
     [ "GetAttributeParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_attribute_parameters.html", null ],
     [ "GetDefaultFieldAccessControlParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_default_field_access_control_parameters.html", null ],
     [ "GetDefaultTemplateAccessControlParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_default_template_access_control_parameters.html", null ],
+    [ "GetDocumentEdocParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_document_edoc_parameters.html", null ],
     [ "GetDocumentLockInfoParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_document_lock_info_parameters.html", null ],
     [ "GetEligibleRecordsParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_eligible_records_parameters.html", null ],
     [ "GetEntryAccessControlParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_entry_access_control_parameters.html", null ],
