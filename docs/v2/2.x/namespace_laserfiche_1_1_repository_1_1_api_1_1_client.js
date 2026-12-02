@@ -106,6 +106,7 @@ var namespace_laserfiche_1_1_repository_1_1_api_1_1_client =
     [ "GetAttributeParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_attribute_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_attribute_parameters" ],
     [ "GetDefaultFieldAccessControlParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_default_field_access_control_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_default_field_access_control_parameters" ],
     [ "GetDefaultTemplateAccessControlParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_default_template_access_control_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_default_template_access_control_parameters" ],
+    [ "GetDocumentEdocParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_document_edoc_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_document_edoc_parameters" ],
     [ "GetDocumentLockInfoParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_document_lock_info_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_document_lock_info_parameters" ],
     [ "GetEligibleRecordsParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_eligible_records_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_eligible_records_parameters" ],
     [ "GetEntryAccessControlParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_entry_access_control_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_get_entry_access_control_parameters" ],
@@ -359,256 +360,36 @@ var namespace_laserfiche_1_1_repository_1_1_api_1_1_client =
     [ "WriteAlternateEdocParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_write_alternate_edoc_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_write_alternate_edoc_parameters" ],
     [ "WritePageParameters", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_write_page_parameters.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_write_page_parameters" ],
     [ "WritePageTextRequest", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_write_page_text_request.html", "class_laserfiche_1_1_repository_1_1_api_1_1_client_1_1_write_page_text_request" ],
-    [ "AccessControlType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a09ae26c0d38478127aa4ee13fb8cf4ec", [
-      [ "Allow", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a09ae26c0d38478127aa4ee13fb8cf4eca45f0fb72a0defdfdb01de4b5a5a6876b", null ],
-      [ "Deny", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a09ae26c0d38478127aa4ee13fb8cf4eca3682d1665cf331373000c20680732d3a", null ]
-    ] ],
-    [ "AnnotationAccessControlType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5dca9894808a2b503b0f00f0ce723d72", [
-      [ "None", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5dca9894808a2b503b0f00f0ce723d72a6adf97f83acf6453d4a6a4b1070f3754", null ],
-      [ "Allow", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5dca9894808a2b503b0f00f0ce723d72a45f0fb72a0defdfdb01de4b5a5a6876b", null ],
-      [ "Deny", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5dca9894808a2b503b0f00f0ce723d72a3682d1665cf331373000c20680732d3a", null ]
-    ] ],
-    [ "AnnotationType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebe", [
-      [ "Highlight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea0b90582f4589d84be89f5b847d4d1ed1", null ],
-      [ "Redaction", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebead96fc043fd13c3ddb18b5ef0ff4673ae", null ],
-      [ "Strikeout", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea7b4cdf52e77f3bad153dbcc7681325d8", null ],
-      [ "Underline", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea852721aa5fc738dfedff2945d71da439", null ],
-      [ "Note", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea3b0649c72650c313a357338dcdfb64ec", null ],
-      [ "Attachment", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebeae9cb217697088a98b1937d111d936281", null ],
-      [ "TextBox", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebeafbe16470e116e861d9fdf08f036ea22f", null ],
-      [ "Bitmap", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea86ee74baff479d85d18f2cda9f8a9518", null ],
-      [ "Line", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea4803e6b9e63dabf04de980788d6a13c4", null ],
-      [ "Rectangle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebeace9291906a4c3b042650b70d7f3b152e", null ],
-      [ "Polyline", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebeaf8fb02b84176d0b0f0007abfd9264fb9", null ],
-      [ "Callout", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea1eaf6bb9a4bb96ff81a5d26a4cc0314c", null ],
-      [ "Stamp", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea875599a8864e3ce5f5484ddc81ceaa0c", null ],
-      [ "FreeHand", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebea0d77efdcd3fbbbf8497cb965f771c30f", null ]
-    ] ],
-    [ "AnnotationVisibility", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a76d40857ec2db2aa0b259b4575278c4c", [
-      [ "CreatorAndOwner", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a76d40857ec2db2aa0b259b4575278c4ca019a0f4dde43a0f5532d4ee9470109c5", null ],
-      [ "Standard", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a76d40857ec2db2aa0b259b4575278c4caeb6d8ae6f20283755b339c0dc273988b", null ],
-      [ "AllUsers", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a76d40857ec2db2aa0b259b4575278c4cad5e0cca8039bbca60e05e1179732e344", null ]
-    ] ],
-    [ "AuditEventType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a6486e4900c18b3aa72026162c4ee0", [
-      [ "DeleteEntry", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a6486e4900c18b3aa72026162c4ee0af0e4ae70efbb88a29e06e76e449f2f13", null ],
-      [ "ExportDocument", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a6486e4900c18b3aa72026162c4ee0ac3f1edf887b14e7ed5fd09f9b4caaa62", null ]
-    ] ],
-    [ "BoxStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ac4643077b799e5427f20c053f8937208", [
-      [ "Rectangle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ac4643077b799e5427f20c053f8937208ace9291906a4c3b042650b70d7f3b152e", null ],
-      [ "Ellipse", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ac4643077b799e5427f20c053f8937208a119518c2134c46108179369f0ce81fa2", null ],
-      [ "RoundedRectangle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ac4643077b799e5427f20c053f8937208a1350fb96c0f23705730f0052ff66dce4", null ]
-    ] ],
-    [ "CreateEntryRequestEntryType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aaf82e69fd04d9aa114e095daf6d1ad84", [
-      [ "Folder", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aaf82e69fd04d9aa114e095daf6d1ad84ab0f2b97dc5d2b76b26e040408bb1d8af", null ],
-      [ "Shortcut", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aaf82e69fd04d9aa114e095daf6d1ad84a756210d98ce28018652ca05e1dcaaf3e", null ]
-    ] ],
-    [ "DispositionState", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036", [
-      [ "Open", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036ac3bf447eabe632720a3aa1a7ce401274", null ],
-      [ "Closed", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036a03f4a47830f97377a35321051685071e", null ],
-      [ "InRetention", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036acd6c0106ec4d67b1aad47a1a4ef7c4ab", null ],
-      [ "Transferred", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036a3f89c42373601337b98bf6f0f9fe997b", null ],
-      [ "Eligible", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036a4358876405775b10c44268aeeeec5f50", null ],
-      [ "Partial", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036a44ffd38a6dea695cbe2b34efdcc6cf27", null ],
-      [ "Final", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036abeae421a14a34f831c113f61323d1ab3", null ]
-    ] ],
-    [ "EligibleRecordsAction", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aef15dc1b40d11bbf9a780fd75e6c1806", [
-      [ "Disposition", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aef15dc1b40d11bbf9a780fd75e6c1806ad914d24d59c20c6cedf1bc52acdf1cd3", null ],
-      [ "Transfer", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aef15dc1b40d11bbf9a780fd75e6c1806a6950810f0d2bba97a6f710c7b965b84e", null ]
-    ] ],
-    [ "EntryAccessScope", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746a", [
-      [ "ThisEntry", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aaad60e22643f69cb1ec8433c8aa5677a1", null ],
-      [ "Folders", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aa60c7502b5c40479908aed919a94c1786", null ],
-      [ "All", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aab1c94ca2fbc3e78fc30069c8d0f01680", null ],
-      [ "NotThisEntry", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aa6e6a59aa0d8de936221ba84baa017df2", null ],
-      [ "FoldersOnly", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aadbed8c540029ff0caf9cf69ea0655ba2", null ],
-      [ "DocumentsOnly", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aaefbf9cc99ce472610a7195f17df19736", null ],
-      [ "Immediate", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aa43f6615bbb2c40a5306ff804094420b1", null ],
-      [ "ImmediateChildren", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aa3b02bf8830a8bf1b20a59a8d653392bb", null ],
-      [ "ImmediateDocuments", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746aacae05c0013f8b4892f714b1174c046c6", null ]
-    ] ],
-    [ "EntryRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbe", [
-      [ "Browse", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea1b9abf135ccb7ed2f2cd9c155137c351", null ],
-      [ "Read", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea7a1a5f3e79fdc91edf2f5ead9d66abb4", null ],
-      [ "WriteContent", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbeabc8296ddf98f2db29c9e9ea648ce2715", null ],
-      [ "AddPage", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea147f1dead11a06b46386e4fd76f873ad", null ],
-      [ "Rename", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea904a8304056d77e4547744781b7ceb50", null ],
-      [ "RemovePage", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea9a88fddb0953d5210ce785357a429ac1", null ],
-      [ "Freeze", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea65467087a19145f43129bba42781aea0", null ],
-      [ "Annotate", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea5493350be66a200980ee57ddd9debc1b", null ],
-      [ "SeeThroughRedactions", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea8691b581f4484d6f2b0ac784364a30bf", null ],
-      [ "SeeAnnotations", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea780418283bc81863b0522e8d5e4e7dfb", null ],
-      [ "SetReviewDate", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbeaea21073ccbeefbcfcf6bb66e0cac7aa6", null ],
-      [ "WriteMetadata", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea5c8f7512293e854ff02ab363ede21be4", null ],
-      [ "CreateFolder", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea6e3016ffc7ec31d02806bc10b74faf8b", null ],
-      [ "CreateDocument", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbeacbddca3b1a2d4b463464191f7e7d1c23", null ],
-      [ "SetEventDate", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea660f8791222be7dc7a35b9cb266e2667", null ],
-      [ "Close", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbead3d2e617335f08df83599665eef8a418", null ],
-      [ "Delete", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbeaf2a6c498fb90ee345d997f888fce3b18", null ],
-      [ "ReadPermissions", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbeae1c92b30b08d486bf4793cf49a55d6af", null ],
-      [ "ChangePermissions", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbeaeee2f0e26d79c327733e00edcd874bb2", null ],
-      [ "TakeOwnership", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbea0148c75e378cd6e4934669437136396e", null ]
-    ] ],
-    [ "EntryType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a9ed8d16c9ae7fae285dd2146c3159023", [
-      [ "Folder", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a9ed8d16c9ae7fae285dd2146c3159023ab0f2b97dc5d2b76b26e040408bb1d8af", null ],
-      [ "RecordSeries", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a9ed8d16c9ae7fae285dd2146c3159023a4b8b16d125d736895040806215a284dd", null ],
-      [ "Document", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a9ed8d16c9ae7fae285dd2146c3159023a0945359809dad1fbf3dea1c95a0da951", null ],
-      [ "Shortcut", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a9ed8d16c9ae7fae285dd2146c3159023a756210d98ce28018652ca05e1dcaaf3e", null ]
-    ] ],
-    [ "ExportEntryRequestImageFormat", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5c71a7575c17077753fbfa922df4576d", [
-      [ "MultiPageTIFF", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5c71a7575c17077753fbfa922df4576da89c8fda143bb3b1eadbe2a27f5626aa8", null ],
-      [ "SinglePageTIFF", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5c71a7575c17077753fbfa922df4576da8ee7a0d17e80c7c4a00c6603e5ab86c0", null ],
-      [ "PNG", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5c71a7575c17077753fbfa922df4576da55505ba281b015ec31f03ccb151b2a34", null ],
-      [ "PDF", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5c71a7575c17077753fbfa922df4576dabcd1b68617759b1dfcff0403a6b5a8d1", null ],
-      [ "JPEG", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5c71a7575c17077753fbfa922df4576da907e06a16862d82ca6907a28a68d0ad6", null ]
-    ] ],
-    [ "ExportEntryRequestPart", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a7c32b116dc33ba7a3e789330bb373", [
-      [ "Image", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a7c32b116dc33ba7a3e789330bb373abe53a0541a6d36f6ecb879fa2c584b08", null ],
-      [ "Text", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a7c32b116dc33ba7a3e789330bb373a9dffbf69ffba8bc38bc4e01abf4b1675", null ],
-      [ "Edoc", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a7c32b116dc33ba7a3e789330bb373abbb9c559d732aa760669c26723d1d4a0", null ],
-      [ "AlternateEdoc", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a7c32b116dc33ba7a3e789330bb373a0238a291a9e5df3df3b249d4fa31ef2d", null ]
-    ] ],
-    [ "FieldFormat", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55", [
-      [ "None", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a6adf97f83acf6453d4a6a4b1070f3754", null ],
-      [ "ShortDate", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a7c5b7580e4269fd93b25519beb510f81", null ],
-      [ "LongDate", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a46893ecaa2a5535d421dea60ed8cd9ad", null ],
-      [ "ShortDateTime", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55afca721616f2e8ad106360f72d88be853", null ],
-      [ "LongDateTime", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55aaf8ed09bd214dc99f090e7a54615c990", null ],
-      [ "ShortTime", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a085a3cce396fbb1bf82dbdab56b11043", null ],
-      [ "LongTime", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55af9a0335a7d441261b3e96bfd8d7969f0", null ],
-      [ "GeneralNumber", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a7aa256be776e8acde54196cd9dd13bac", null ],
-      [ "Currency", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a386c339d37e737a436499d423a77df0c", null ],
-      [ "Percent", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55aadaaee4b22041c27198d410c68d952c9", null ],
-      [ "Scientific", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a21234a0e100d74037a4da2e53f3200d7", null ],
-      [ "Custom", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55a90589c47f06eb971d548591f23c285af", null ]
-    ] ],
-    [ "FieldMergeConflictStrategy", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae48fb9f558074b22e7c1e65738970515", [
-      [ "Fail", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae48fb9f558074b22e7c1e65738970515aceaa0734f0b3c738120c67344d8f3ec1", null ],
-      [ "MakeMultivalue", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae48fb9f558074b22e7c1e65738970515a734838a083e8ad4d62fafaa9dd643d45", null ],
-      [ "UseFirstField", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae48fb9f558074b22e7c1e65738970515a9eee426405718056db5035ca148dfc34", null ]
-    ] ],
-    [ "FieldRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113", [
-      [ "ReadValue", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113a9e41411920c1f8698322c4e01a7756f8", null ],
-      [ "SetValue", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113a02805a1bfd3cf62fe0e90f41c945c6e0", null ],
-      [ "SetValueOnce", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113a3517e75bb478ed2575df515a05419bca", null ],
-      [ "ModifyDefinition", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113a7d7e974d8b5522926a7bc547811ec512", null ],
-      [ "Delete", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113af2a6c498fb90ee345d997f888fce3b18", null ],
-      [ "ReadPermissions", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113ae1c92b30b08d486bf4793cf49a55d6af", null ],
-      [ "ChangePermissions", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113aeee2f0e26d79c327733e00edcd874bb2", null ],
-      [ "TakeOwnership", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113a0148c75e378cd6e4934669437136396e", null ]
-    ] ],
-    [ "FieldType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1da", [
-      [ "DateTime", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daa8cf10d2341ed01492506085688270c1e", null ],
-      [ "Blob", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daae8016c85ada38bdc5fac616ec1318047", null ],
-      [ "Date", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daa44749712dbec183e983dcd78a7736c41", null ],
-      [ "ShortInteger", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daa02bb40f529866e652eb636d940c36c35", null ],
-      [ "LongInteger", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daa583810d28a887e375ea568392c6fb46c", null ],
-      [ "List", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daa4ee29ca12c7d126654bd0e5275de6135", null ],
-      [ "Number", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daab2ee912b91d69b435159c7c3f6df7f5f", null ],
-      [ "String", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daa27118326006d3829667a400ad23d5d98", null ],
-      [ "Time", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1daaa76d4ef5f3f6a672bbfab2865563e530", null ]
-    ] ],
-    [ "FillStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a93450c852ea0dc97ffc5168069ed1bc0", [
-      [ "None", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a93450c852ea0dc97ffc5168069ed1bc0a6adf97f83acf6453d4a6a4b1070f3754", null ],
-      [ "Solid", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a93450c852ea0dc97ffc5168069ed1bc0ae41480b6bbfbf7407974a88d3d34f4fa", null ]
-    ] ],
-    [ "GeneratePagesImageType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcc0ac0e6ed60f4d4e7789c960f2cd63", [
-      [ "BlackAndWhite", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcc0ac0e6ed60f4d4e7789c960f2cd63ace2dbd4b15ef1a76c45ee67feecc5bb5", null ],
-      [ "StandardColor", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcc0ac0e6ed60f4d4e7789c960f2cd63a3b14ca83173819b48b37125d4dd44709", null ],
-      [ "HighQualityColor", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcc0ac0e6ed60f4d4e7789c960f2cd63a942a755ca89c28bafd561ae04a5f6f0b", null ]
-    ] ],
-    [ "HitType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386", [
-      [ "PageContent", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a217a8414e74a7dab1b94bf0c7f0641cc", null ],
-      [ "Note", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a3b0649c72650c313a357338dcdfb64ec", null ],
-      [ "Callout", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a1eaf6bb9a4bb96ff81a5d26a4cc0314c", null ],
-      [ "TextBox", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386afbe16470e116e861d9fdf08f036ea22f", null ],
-      [ "Edoc", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386abbb9c559d732aa760669c26723d1d4a0", null ],
-      [ "Prop", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a65b890b222ef14dd81ea7a4396932428", null ],
-      [ "Name", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a49ee3087348e8d44e1feda1917443987", null ],
-      [ "Extension", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a63e4e92bb7d207ca577b11c07f827279", null ],
-      [ "VersionGroupNote", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a033c531695b13e57a89a60da7729d11a", null ],
-      [ "VersionComment", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a5bf56bacf00bdbe42dd660353b409ea9", null ],
-      [ "Field", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a6f16a5f8ff5d75ab84c018adacdfcbb7", null ],
-      [ "SignatureComment", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a9c3e33b902b24e6e9895f5de703699bd", null ],
-      [ "CertificateSubject", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a7e3e07257ee7a9591b0269fa312b4d13", null ],
-      [ "TagComment", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386a13e9dc314ed18af8ae9350a7fd3e0dd3", null ],
-      [ "AnnotationComment", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386ac4ea8515d30384786379e6d305051573", null ],
-      [ "Attachment", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386ae9cb217697088a98b1937d111d936281", null ]
-    ] ],
-    [ "LineEndingStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7", [
-      [ "None", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7a6adf97f83acf6453d4a6a4b1070f3754", null ],
-      [ "Open", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7ac3bf447eabe632720a3aa1a7ce401274", null ],
-      [ "Closed", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7a03f4a47830f97377a35321051685071e", null ],
-      [ "OpenReversed", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7ac0cbe1fed9073fc28cbe2a107fa226fb", null ],
-      [ "ClosedReversed", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7a67258de314470a137e0e569e28cbc269", null ],
-      [ "Butt", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7ab2635ed1075287dea1eb1598a90df1fe", null ],
-      [ "Diamond", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7a8f7671185d590914ac21c7511767b699", null ],
-      [ "Round", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7ab7f41fc1412ad2ee75e9b2635d3b9d5c", null ],
-      [ "Square", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7aceb46ca115d05c51aa5a16a8867c3304", null ],
-      [ "Slash", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7a358cfe58715d680d9ab09f82e4010cbc", null ]
-    ] ],
-    [ "LineStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7", [
-      [ "Solid", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7ae41480b6bbfbf7407974a88d3d34f4fa", null ],
-      [ "Dashed1", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7aac23c7ee30711421f15da0bdb3bc364e", null ],
-      [ "Dashed2", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7a2fefc8aa66b44c0fd4a2156180e85bf4", null ],
-      [ "Dashed3", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7a7d663feb4941ebaec79b2602d6533223", null ],
-      [ "Dashed4", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7a11ef5969679c16bf125b1a4dc0737d95", null ],
-      [ "Dashed5", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7a6c673069136c2df3671160e2ff87279c", null ],
-      [ "Dashed6", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7a84439e1861f38bf6400f907455cc07a5", null ],
-      [ "Cloud1", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7adbaa902f5c61af4abb8000ff4da5fa26", null ],
-      [ "Cloud2", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7a0fcbf10001dfd72d3f77a55c0cbc85aa", null ]
-    ] ],
-    [ "RecordEntryType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a0b6ae3eb8de8209ca98454b312f65340", [
-      [ "Record", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a0b6ae3eb8de8209ca98454b312f65340a6a0d9eaee314c567fd72fb97ee707a36", null ],
-      [ "RecordFolder", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a0b6ae3eb8de8209ca98454b312f65340a2052aeea1023dd464998eb94554dfd65", null ]
-    ] ],
-    [ "ReviewIntervalUnit", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6665b6dc34ddd99fd6d037f05c5ee126", [
-      [ "NotApplicable", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6665b6dc34ddd99fd6d037f05c5ee126a7599922e28b6009660de5e67f8ce210c", null ],
-      [ "Day", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6665b6dc34ddd99fd6d037f05c5ee126a03727ac48595a24daed975559c944a44", null ],
-      [ "Month", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6665b6dc34ddd99fd6d037f05c5ee126a7cbb885aa1164b390a0bc050a64e1812", null ]
-    ] ],
-    [ "StampScope", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a40a5cda179bfea2a737d5bfd90a6cf30", [
-      [ "Public", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a40a5cda179bfea2a737d5bfd90a6cf30a3d067bedfe2f4677470dd6ccf64d05ed", null ],
-      [ "Personal", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a40a5cda179bfea2a737d5bfd90a6cf30a184daff620aca4ad23fd2bf70d0b76af", null ],
-      [ "All", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a40a5cda179bfea2a737d5bfd90a6cf30ab1c94ca2fbc3e78fc30069c8d0f01680", null ]
-    ] ],
-    [ "TaskStatus", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aacda182df7dba8ce63a50654d7232ba8", [
-      [ "NotStarted", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aacda182df7dba8ce63a50654d7232ba8afa7be7845bc42b3491d9d0377958be94", null ],
-      [ "InProgress", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aacda182df7dba8ce63a50654d7232ba8a12d868c18cb29bf58f02b504be9033fd", null ],
-      [ "Completed", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aacda182df7dba8ce63a50654d7232ba8a07ca5050e697392c9ed47e6453f1453f", null ],
-      [ "Failed", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aacda182df7dba8ce63a50654d7232ba8ad7c8c85bf79bbe1b7188497c32c3b0ca", null ],
-      [ "Cancelled", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aacda182df7dba8ce63a50654d7232ba8aa149e85a44aeec9140e92733d9ed694e", null ]
-    ] ],
-    [ "TaskType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609b", [
-      [ "CopyEntry", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609ba4b8329c137c320a382267bb685f21377", null ],
-      [ "DeleteEntry", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609baf0e4ae70efbb88a29e06e76e449f2f13", null ],
-      [ "ExportEntry", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609ba7f700f7e4d473e53b68734c16f182803", null ],
-      [ "ImportUploadedParts", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609bae10783800889574fa350be91440ce854", null ],
-      [ "SearchEntry", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609bae5ee526fc6a54961bfbf91bf24505496", null ],
-      [ "WriteAltEdocUploadedParts", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609ba1210588fb8d666e53262d1143a14fe38", null ]
-    ] ],
-    [ "TemplateRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935", [
-      [ "ReadDefinition", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935a35eced79cbb38753b96a1381bd9b6ddf", null ],
-      [ "Modify", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935a7f090bbab1cc7f9c08bf4e54d932d3c0", null ],
-      [ "Delete", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935af2a6c498fb90ee345d997f888fce3b18", null ],
-      [ "ReadPermissions", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935ae1c92b30b08d486bf4793cf49a55d6af", null ],
-      [ "ChangePermissions", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935aeee2f0e26d79c327733e00edcd874bb2", null ],
-      [ "TakeOwnership", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935a0148c75e378cd6e4934669437136396e", null ]
-    ] ],
-    [ "TextDirection", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a1227460955e8a4f0bb75e779c057da93", [
-      [ "LeftToRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a1227460955e8a4f0bb75e779c057da93ad1e80c506f4c89e3c4fb1c1b4867a03c", null ],
-      [ "TopToBottom", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a1227460955e8a4f0bb75e779c057da93af2b1a19a8d0f523d042f9ede79a80804", null ],
-      [ "RightToLeft", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a1227460955e8a4f0bb75e779c057da93ab7b0ea3028791689ea070674776855e2", null ],
-      [ "BottomToTop", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a1227460955e8a4f0bb75e779c057da93a63dc349be51108dcfd197c7ab02b486a", null ]
-    ] ],
-    [ "WatermarkPosition", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544b", [
-      [ "TopLeft", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544bab32beb056fbfe36afbabc6c88c81ab36", null ],
-      [ "TopCenter", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544ba91b8ede24b7f93a98ae4dcaade15d468", null ],
-      [ "TopRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544ba1d85a557894c340c318493f33bfa8efb", null ],
-      [ "MiddleLeft", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544ba1d536cb49605c6a39292c33cfc5e872a", null ],
-      [ "DeadCenter", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544baa3ccbf3435ba74d5870607c88584ae0f", null ],
-      [ "MiddleRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544ba3b9c2b3657981eb77a10390aa0e8c156", null ],
-      [ "BottomLeft", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544ba98e5a1c44509157ebcaf46c515c78875", null ],
-      [ "BottomCenter", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544babf7d9c8ad2f89a37cf5378b5fec0b420", null ],
-      [ "BottomRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544ba9146bfc669fddc88db2c4d89297d0e9a", null ]
-    ] ]
+    [ "AccessControlType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a09ae26c0d38478127aa4ee13fb8cf4ec", null ],
+    [ "AnnotationAccessControlType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5dca9894808a2b503b0f00f0ce723d72", null ],
+    [ "AnnotationType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f2bd7ddb28e97735bcf6eedc9d44ebe", null ],
+    [ "AnnotationVisibility", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a76d40857ec2db2aa0b259b4575278c4c", null ],
+    [ "AuditEventType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a6486e4900c18b3aa72026162c4ee0", null ],
+    [ "BoxStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ac4643077b799e5427f20c053f8937208", null ],
+    [ "CreateEntryRequestEntryType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aaf82e69fd04d9aa114e095daf6d1ad84", null ],
+    [ "DispositionState", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6576f432939f38086822686e33bbe036", null ],
+    [ "EligibleRecordsAction", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aef15dc1b40d11bbf9a780fd75e6c1806", null ],
+    [ "EntryAccessScope", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aea891e9a413fb4fedaa7200dd9b5746a", null ],
+    [ "EntryRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcd82347b66ff7c6632ef6344b037bbe", null ],
+    [ "EntryType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a9ed8d16c9ae7fae285dd2146c3159023", null ],
+    [ "ExportEntryRequestImageEncoding", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adb3f859d00d7621aebb70d18cfef89b7", null ],
+    [ "ExportEntryRequestImageFormat", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5c71a7575c17077753fbfa922df4576d", null ],
+    [ "ExportEntryRequestPart", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a22a7c32b116dc33ba7a3e789330bb373", null ],
+    [ "FieldFormat", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5f05b2e7f2944a6b3e8fec73da1f4a55", null ],
+    [ "FieldMergeConflictStrategy", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae48fb9f558074b22e7c1e65738970515", null ],
+    [ "FieldRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a5127240342db07dc7fca825b3bd2d113", null ],
+    [ "FieldType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aa01498a3ceb2fa74dc9536c16caef1da", null ],
+    [ "FillStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a93450c852ea0dc97ffc5168069ed1bc0", null ],
+    [ "GeneratePagesImageType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#adcc0ac0e6ed60f4d4e7789c960f2cd63", null ],
+    [ "HitType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ae44f100e04e667fcd1c9a7dedcae5386", null ],
+    [ "LineEndingStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a137d36da007f80843341255cbb83e7b7", null ],
+    [ "LineStyle", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a86e0f5648542856159bb40775c854aa7", null ],
+    [ "RecordEntryType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a0b6ae3eb8de8209ca98454b312f65340", null ],
+    [ "ReviewIntervalUnit", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a6665b6dc34ddd99fd6d037f05c5ee126", null ],
+    [ "StampScope", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a40a5cda179bfea2a737d5bfd90a6cf30", null ],
+    [ "TaskStatus", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#aacda182df7dba8ce63a50654d7232ba8", null ],
+    [ "TaskType", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a026844c14ab62f42a2e19b54d622609b", null ],
+    [ "TemplateRight", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#ad9c2ce7a12a901ef50f6e6d04275b935", null ],
+    [ "TextDirection", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a1227460955e8a4f0bb75e779c057da93", null ],
+    [ "WatermarkPosition", "namespace_laserfiche_1_1_repository_1_1_api_1_1_client.html#a7c5f04c75e1dabd2cfab85f131f3544b", null ]
 ];
