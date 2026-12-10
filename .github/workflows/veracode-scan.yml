@@ -36,5 +36,5 @@ jobs:
 
     - name: Run Veracode Software Composition Analysis (SCA)
       env:
-        SRCCLR_API_TOKEN: ${{ secrets.SRCCLR_API_TOKEN }}
+        SRCCLR_API_TOKEN: ${{ secrets.SRCCLR_API_TOKEN_PUBLIC }}
       run: curl --silent --show-error --location https://download.sourceclear.com/ci.sh | sh -s -- scan ./ --update-advisor --allow-dirty
