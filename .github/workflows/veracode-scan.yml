@@ -31,8 +31,8 @@ jobs:
         appname: 'lf-repository-api-client-dotnet'
         createprofile: true
         filepath: 'src/bin/Debug/netstandard2.0'
-        vid: '${{ secrets.VERACODE_API_ID }}'
-        vkey: '${{ secrets.VERACODE_API_KEY }}'
+        vid: '${{ secrets.VERACODE_API_ID_PUBLIC }}'
+        vkey: '${{ secrets.VERACODE_API_KEY_PUBLIC }}'
 
     - name: Run Veracode Software Composition Analysis (SCA)
       env:
