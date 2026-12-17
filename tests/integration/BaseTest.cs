@@ -9,6 +9,7 @@ using System;
 using System.IO;
 using System.Linq;
 using System.Reflection;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 namespace Laserfiche.Repository.Api.Client.IntegrationTest
@@ -337,14 +338,27 @@ namespace Laserfiche.Repository.Api.Client.IntegrationTest
         // The template tests reuse existing repository field definitions rather than creating their
         // own: 6.3.C is independent of 6.3.A, so CreateFieldDefinition isn't on the base swagger.
         // Pick from whatever the repository already has.
+        private static readonly Regex PathSafeFieldName = new Regex(@"^[\p{L}\p{N} _-]+$", RegexOptions.Compiled);
+
+        // Template ID of the repository's virtual "<Automatically select template>" template. Repositories
+        // with automatic template selection turned on list it alongside real templates; assigning it requests
+        // auto-classification rather than naming a template, so tests that assign a template must skip it.
+        protected const int AutomaticTemplateSelectionTemplateId = 2147483646;
+
+        protected static bool IsAssignableTemplate(TemplateDefinition template) =>
+            template.Id != AutomaticTemplateSelectionTemplateId;
+
         protected async Task<string[]> PickExistingFieldNamesAsync(int count)
         {
             var fields = await client.FieldDefinitionsClient.ListFieldDefinitionsAsync(new ListFieldDefinitionsParameters
             {
                 RepositoryId = RepositoryId,
             }).ConfigureAwait(false);
+            // [AI-Generated] by Opus 5.5 v0.001 on 2026-12-17
+            // Only names that are safe as a URL path segment: the per-field template routes put the
+            // field name in the path, and a name containing '/' is not routable (404 before the action).
             var names = fields.Value?
-                .Where(f => !string.IsNullOrEmpty(f.Name))
+                .Where(f => !string.IsNullOrEmpty(f.Name) && PathSafeFieldName.IsMatch(f.Name))
                 .Select(f => f.Name)
                 .Take(count)
                 .ToArray() ?? Array.Empty<string>();
