@@ -43,6 +43,10 @@ namespace Laserfiche.Repository.Api.Client.IntegrationTest.Entries
             
             foreach (var templateDefinition in templateDefinitions)
             {
+                if (!IsAssignableTemplate(templateDefinition))
+                {
+                    continue;
+                }
                 var templateFieldDefinitionCollectionResponse = await client.TemplateDefinitionsClient.ListTemplateFieldDefinitionsByTemplateIdAsync(new ListTemplateFieldDefinitionsByTemplateIdParameters()
                 {
                     RepositoryId = RepositoryId,
